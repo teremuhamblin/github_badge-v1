@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/tag/Teremu/github_badge?label=Version&color=blueviolet&style=for-the-badge" />
-  <img src="https://img.shields.io/github/actions/workflow/status/Teremu/github_badge/ci.yml?label=CI&style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/github/v/tag/teremuhamblin/github_badge-v1?label=Version&color=blueviolet&style=for-the-badge" />
+  <img src="https://img.shields.io/github/actions/workflow/status/teremuhamblin/github_badge-v1/test.yml?label=CI&style=for-the-badge&logo=github" />
   <img src="https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/github/license/Teremu/github_badge?style=for-the-badge&color=yellow" />
+  <img src="https://img.shields.io/github/license/teremuhamblin/github_badge-v1?style=for-the-badge&color=yellow" />
 </p>
 
 ---
@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/licence/Teremu/github_badge?style=flat-square" />
+  <img src="https://img.shields.io/github/license/teremuhamblin/github_badge-v1?style=flat-square" />
 </p>
 
 <p align="center">
