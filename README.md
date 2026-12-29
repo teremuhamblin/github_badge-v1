@@ -3,7 +3,9 @@
   <img src="https://img.shields.io/badge/github_badge-Enterprise%20Badge%20Suite-0052CC?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-<h1 align="center">🏢 GitHub Badge — Enterprise Grade Badge Generator</h1>
+<h1 align="center">🏢 GitHub Badge. Enterprise Grade Badge Generator</h1>
+
+[![Deploy Pages](https://github.com/teremuhamblin/github_badge-v1/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/teremuhamblin/github_badge-v1/actions/workflows/deploy-pages.yml)
 
 <p align="center">
   <em>Un système professionnel pour générer, gérer et automatiser des badges GitHub dynamiques.</em>
