@@ -27,7 +27,10 @@
 ---
 
 # 🚀 github_badge
- > Débloquer des badges GitHub rapidement
+
+[![CI](https://github.com/teremuhamblin/github_badge-v1/actions/workflows/test.yml/badge.svg)](https://github.com/teremuhamblin/github_badge-v1/actions/workflows/test.yml)
+
+> Débloquer des badges GitHub rapidement
 
 - Ce repo est conçu pour débloquer plusieurs badges GitHub en quelques minutes.
 
